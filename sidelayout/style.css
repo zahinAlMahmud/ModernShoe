@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: #fff;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo .blue {
+    color: #00aaff;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.right-buttons {
+    display: flex;
+    align-items: center;
+}
+
+.shop-btn {
+    background: #00aaff;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.icon {
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 8%;
+    background: linear-gradient(to right, #fff, #e6f7ff);
+}
+
+.text {
+    max-width: 500px;
+}
+
+.sale {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 5px;
+}
+
+.text h1 {
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+.desc {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.socials a {
+    margin-right: 10px;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.purchase-btn {
+    background: #00aaff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.image img {
+    width: 400px;
+    transform: rotate(-5deg);
+}

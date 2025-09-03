@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="side.css">
+    <title>Sidenavbar</title>
+</head>
+<body>
+    <main id="sidebar">
+        <nav>
+            <p class="x"> X </p>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Po</a></li>
+            </ul>
+        </nav>
+    </main>
+
+    <script>
+        let btn  = document.getElementsByClassName('x')[0];
+        let sidebar = document.getElementById('sidebar')
+        
+        btn.addEventListener("click",function(){
+            side.classList.toggle('hidden');
+        })
+    </script>
+    
+</body>
+</html>

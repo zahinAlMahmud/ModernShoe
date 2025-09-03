@@ -1,0 +1,67 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+main{
+    width: 200px;
+    height: 100vh;
+    border: 1px solid red;
+    position: fixed;
+    background-color: aqua;
+    transition: transform 0.3s ease;
+}
+
+main.hidden{
+    transform: translate(-100%);
+}
+
+nav{
+    position: fixed;
+    width: 200px;
+}
+/* nav .x{
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 10px;
+    background: lightgray;
+    
+} */
+ nav .x {
+    position: fixed;       /* Stay fixed in place */
+    top: 0;                /* Stick to the top */
+    left: 0;               /* Align with sidebar */
+    width: 200px;          /* Same as sidebar width */
+    height: 50px;          /* Button height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: lightgray;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 500;
+    z-index: 2;            /* Make sure it's above the links */
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    text-decoration: none;
+    top: 80px;
+    left: 0px;
+    right: 0px;    
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 24px;
+    gap:10px;
+    
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Collapsible Sidebar</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+  }
+
+  /* Sidebar */
+  main {
+    width: 200px;
+    height: 100vh;
+    background-color: aqua;
+    border-right: 1px solid #ccc;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transition: transform 0.3s ease;
+    transform: translateX(0); /* Visible by default */
+    display: flex;
+    flex-direction: column;
+  }
+
+  main.hidden {
+    transform: translateX(-100%); /* Hide sidebar */
+  }
+
+  /* Close button */
+  main .x {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: lightgray;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 500;
+    z-index: 2;
+  }
+
+  /* Content inside sidebar */
+  main nav {
+    flex: 1;
+    padding: 10px;
+  }
+
+  /* Open button */
+  .open-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    padding: 10px 15px;
+    background-color: orange;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #fff;
+    border-radius: 5px;
+  }
+</style>
+</head>
+<body>
+
+<button class="open-btn">☰ Open Sidebar</button>
+
+<main id="sidebar">
+  <p class="x">X</p>
+  <nav>
+    <ul>
+      <li>Home</li>
+      <li>About</li>
+      <li>Services</li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+</main>
+
+<script>
+  const sidebar = document.getElementById('sidebar');
+  const openBtn = document.querySelector('.open-btn');
+  const closeBtn = document.querySelector('main .x');
+
+  openBtn.addEventListener('click', () => {
+    sidebar.classList.remove('hidden');
+  });
+
+  closeBtn.addEventListener('click', () => {
+    sidebar.classList.add('hidden');
+  });
+</script>
+
+</body>
+</html>
